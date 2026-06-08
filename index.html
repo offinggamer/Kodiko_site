@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KODIKO.org — Custom software development, AI automation, ERP integrations, and self-hosted business solutions for enterprise clients.">
+  <meta name="keywords" content="KODIKO, software development, AI automation, ERPNext, workflow automation, self-hosted, enterprise">
+  <meta name="author" content="KODIKO.org">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="KODIKO.org — Software, Automation & Growth">
+  <meta property="og:description" content="Building software, automating business, empowering growth. Custom web apps, AI agents, ERP integrations, and on-premise solutions.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kodiko.org">
+  <meta name="theme-color" content="#0B0F14">
+  <title>KODIKO.org — Software, Automation & Growth</title>
+  <link rel="canonical" href="https://kodiko.org">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link" data-i18n="skipLink">Skip to main content</a>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="nav__logo" aria-label="KODIKO.org home">
+        <span class="nav__logo-icon" aria-hidden="true">K</span>
+        <span class="nav__logo-text">KODIKO<span class="nav__logo-dot">.org</span></span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <div class="nav__menu" id="navMenu">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link" data-i18n="nav.home">Home</a></li>
+          <li><a href="#about" class="nav__link" data-i18n="nav.about">About</a></li>
+          <li><a href="#services" class="nav__link" data-i18n="nav.services">Services</a></li>
+          <li><a href="#products" class="nav__link" data-i18n="nav.products">Products</a></li>
+          <li><a href="#technologies" class="nav__link" data-i18n="nav.technologies">Technologies</a></li>
+          <li><a href="#process" class="nav__link" data-i18n="nav.process">Process</a></li>
+          <li><a href="#contact" class="nav__link" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button class="lang-switcher__btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-switcher__btn" data-lang="de" aria-pressed="false">DE</button>
+          <button class="lang-switcher__btn" data-lang="hu" aria-pressed="false">HU</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__orb hero__orb--1"></div>
+        <div class="hero__orb hero__orb--2"></div>
+        <div class="hero__orb hero__orb--3"></div>
+        <div class="hero__grid"></div>
+      </div>
+      <div class="container hero__content">
+        <p class="hero__badge reveal" data-i18n="hero.badge">Enterprise Software & AI Solutions</p>
+        <h1 class="hero__title reveal" id="hero-title" data-i18n="hero.title">Building Software, Automating Business, Empowering Growth</h1>
+        <p class="hero__subtitle reveal" data-i18n="hero.subtitle">KODIKO.org develops custom web applications, AI automations, intelligent agents, workflow automation, on-premise and self-hosted systems, ERP integrations, API integrations, and end-to-end digital transformation projects for businesses that demand reliability, security, and measurable results.</p>
+        <ul class="hero__tags reveal" aria-label="Core capabilities">
+          <li data-i18n="hero.tag1">Custom Web Applications</li>
+          <li data-i18n="hero.tag2">AI Automations</li>
+          <li data-i18n="hero.tag3">AI Agents</li>
+          <li data-i18n="hero.tag4">Workflow Automation</li>
+          <li data-i18n="hero.tag5">On-Premise Solutions</li>
+          <li data-i18n="hero.tag6">Self-Hosted Systems</li>
+          <li data-i18n="hero.tag7">ERP Integrations</li>
+          <li data-i18n="hero.tag8">API Integrations</li>
+          <li data-i18n="hero.tag9">Digital Transformation</li>
+        </ul>
+        <div class="hero__cta reveal">
+          <a href="#contact" class="btn btn--primary" data-i18n="hero.ctaContact">Contact Me</a>
+          <a href="#products" class="btn btn--secondary" data-i18n="hero.ctaProducts">My Products</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label" data-i18n="about.label">About</span>
+          <h2 class="section__title" id="about-title" data-i18n="about.title">Who I Am</h2>
+          <p class="section__desc" data-i18n="about.desc">I partner with companies to design, build, and deploy software systems that automate operations, integrate business data, and scale with your organization — from cloud APIs to fully self-hosted infrastructure.</p>
+        </header>
+
+        <div class="about__roles reveal">
+          <h3 class="about__subtitle" data-i18n="about.rolesTitle">I am</h3>
+          <div class="card-grid card-grid--4" id="rolesGrid"></div>
+        </div>
+
+        <div class="about__expertise reveal">
+          <h3 class="about__subtitle" data-i18n="about.expertiseTitle">Expertise</h3>
+          <div class="card-grid card-grid--4" id="expertiseGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label" data-i18n="services.label">Services</span>
+          <h2 class="section__title" id="services-title" data-i18n="services.title">What I Deliver</h2>
+          <p class="section__desc" data-i18n="services.desc">End-to-end solutions tailored to your business processes, infrastructure requirements, and long-term growth strategy.</p>
+        </header>
+        <div class="card-grid card-grid--3" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section products" id="products" aria-labelledby="products-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label" data-i18n="products.label">Products</span>
+          <h2 class="section__title" id="products-title" data-i18n="products.title">My Products</h2>
+          <p class="section__desc" data-i18n="products.desc">Ready-to-deploy and customizable solutions built from real-world enterprise automation experience.</p>
+        </header>
+        <div class="card-grid card-grid--3" id="productsGrid" role="list"></div>
+      </div>
+    </section>
+
+    <!-- Why Work With Me -->
+    <section class="section stats" id="why" aria-labelledby="stats-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label" data-i18n="stats.label">Why KODIKO</span>
+          <h2 class="section__title" id="stats-title" data-i18n="stats.title">Why Work With Me</h2>
+        </header>
+        <div class="stats__grid" id="statsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Technologies -->
+    <section class="section technologies" id="technologies" aria-labelledby="tech-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label" data-i18n="tech.label">Stack</span>
+          <h2 class="section__title" id="tech-title" data-i18n="tech.title">Technology Stack</h2>
+          <p class="section__desc" data-i18n="tech.desc">Proven technologies selected for performance, maintainability, and enterprise-grade deployments.</p>
+        </header>
+        <div class="tech__grid" id="techGrid"></div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section process" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label" data-i18n="process.label">Process</span>
+          <h2 class="section__title" id="process-title" data-i18n="process.title">How We Work Together</h2>
+          <p class="section__desc" data-i18n="process.desc">A transparent, collaborative approach from first conversation to long-term support.</p>
+        </header>
+        <ol class="timeline" id="processTimeline"></ol>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__wrapper">
+        <header class="section__header reveal">
+          <span class="section__label" data-i18n="contact.label">Contact</span>
+          <h2 class="section__title" id="contact-title" data-i18n="contact.title">Let's Build Something Great</h2>
+          <p class="section__desc" data-i18n="contact.desc">Tell me about your project, integration challenge, or automation goal. I typically respond within one business day.</p>
+        </header>
+
+        <div class="contact__grid reveal">
+          <form class="contact__form glass" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name" data-i18n="contact.nameLabel">Name</label>
+              <input type="text" id="name" name="name" required autocomplete="name" data-i18n-placeholder="contact.namePlaceholder">
+              <span class="form-error" id="nameError" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="email" data-i18n="contact.emailLabel">Email</label>
+              <input type="email" id="email" name="email" required autocomplete="email" data-i18n-placeholder="contact.emailPlaceholder">
+              <span class="form-error" id="emailError" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="company" data-i18n="contact.companyLabel">Company</label>
+              <input type="text" id="company" name="company" autocomplete="organization" data-i18n-placeholder="contact.companyPlaceholder">
+            </div>
+            <div class="form-group">
+              <label for="message" data-i18n="contact.messageLabel">Message</label>
+              <textarea id="message" name="message" rows="5" required data-i18n-placeholder="contact.messagePlaceholder"></textarea>
+              <span class="form-error" id="messageError" role="alert"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" data-i18n="contact.submit">Send Message</button>
+            <p class="form-success" id="formSuccess" role="status" hidden data-i18n="contact.success">Thank you! Your message has been sent successfully.</p>
+          </form>
+
+          <aside class="contact__info glass">
+            <h3 data-i18n="contact.infoTitle">Get in Touch</h3>
+            <ul class="contact__details">
+              <li>
+                <span class="contact__icon" aria-hidden="true">✉</span>
+                <div>
+                  <span class="contact__detail-label" data-i18n="contact.emailInfo">Email</span>
+                  <a href="mailto:hello@kodiko.org">hello@kodiko.org</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact__icon" aria-hidden="true">🌐</span>
+                <div>
+                  <span class="contact__detail-label" data-i18n="contact.websiteInfo">Website</span>
+                  <a href="https://kodiko.org" target="_blank" rel="noopener noreferrer">kodiko.org</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact__icon" aria-hidden="true">in</span>
+                <div>
+                  <span class="contact__detail-label" data-i18n="contact.linkedinInfo">LinkedIn</span>
+                  <a href="https://linkedin.com/in/kodiko" target="_blank" rel="noopener noreferrer" data-i18n="contact.linkedinPlaceholder">Connect on LinkedIn</a>
+                </div>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#home" class="footer__logo">KODIKO<span>.org</span></a>
+        <p data-i18n="footer.tagline">Software development, AI automation, and enterprise integrations.</p>
+      </div>
+      <nav class="footer__links" aria-label="Footer navigation">
+        <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+        <ul>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#products" data-i18n="nav.products">Products</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer__lang">
+        <h4 data-i18n="footer.language">Language</h4>
+        <div class="lang-switcher lang-switcher--footer" role="group" aria-label="Language selector">
+          <button class="lang-switcher__btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-switcher__btn" data-lang="de" aria-pressed="false">DE</button>
+          <button class="lang-switcher__btn" data-lang="hu" aria-pressed="false">HU</button>
+        </div>
+      </div>
+      <div class="footer__social">
+        <h4 data-i18n="footer.social">Social</h4>
+        <ul class="footer__social-list">
+          <li><a href="#" aria-label="LinkedIn" data-i18n="footer.linkedin">LinkedIn</a></li>
+          <li><a href="#" aria-label="GitHub" data-i18n="footer.github">GitHub</a></li>
+          <li><a href="#" aria-label="Twitter / X" data-i18n="footer.twitter">Twitter / X</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <p>&copy; <span id="year"></span> KODIKO.org. <span data-i18n="footer.rights">All rights reserved.</span></p>
+    </div>
+  </footer>
+
+  <!-- Product Modal -->
+  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__content glass">
+      <button class="modal__close" id="modalClose" aria-label="Close product details">&times;</button>
+      <div class="modal__image-wrap">
+        <img class="modal__image" id="modalImage" src="" alt="">
+      </div>
+      <div class="modal__body">
+        <span class="modal__category" id="modalCategory"></span>
+        <h2 class="modal__title" id="modalTitle"></h2>
+        <p class="modal__desc" id="modalDesc"></p>
+        <h3 class="modal__features-title" data-i18n="products.features">Key Features</h3>
+        <ul class="modal__features" id="modalFeatures"></ul>
+        <a href="#contact" class="btn btn--primary" id="modalContact" data-i18n="products.contactBtn">Contact About This Product</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
